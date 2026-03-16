@@ -4,7 +4,7 @@
 - 🌱 I’m currently learning **.NET**
 
 - 👨‍💻 My Portfolio [https://sahil-ali.netlify.app/](https://sahil-ali.netlify.app/)
-- 
+ 
 - 💬 Ask me about **react, python**
 
 - 📫 How to reach me **sahil369ali@gmail.com**
