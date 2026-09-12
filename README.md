@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Sahil Ali</h1>
 <h3 align="center">A passionate frontend developer from Nepal</h3>
 
-- 🌱 I’m currently learning **.NET**
+- 🌱 I’m currently focused on **Software Development**
 
 - 👨‍💻 My Portfolio [https://sahil-ali.netlify.app/](https://sahil-ali.netlify.app/)
  
