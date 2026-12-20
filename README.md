@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **sahil369ali@gmail.com**
 
-<h2> Working at <a href="https://brightlabsolutions.com/" alt="Bright Labs Solutions"> Bright Labs Solutions </a>
+<h2> Working at <a href="https://brightlabssolutions.com.np/" alt="Bright Labs Solutions"> Bright Labs Solutions </a>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
