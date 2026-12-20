@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently focused on **Software Development**
 
-- 👨‍💻 My Portfolio [https://sahil-ali.netlify.app/](https://sahil-ali.netlify.app/)
+- 👨‍💻 My Portfolio []()
  
 - 💬 Ask me about **react, python**
 
